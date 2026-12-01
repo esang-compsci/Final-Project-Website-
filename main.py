@@ -491,4 +491,4 @@ def about(state: State):
 
 
 # Start the website with its initial state and prosthetic catalog.
-start_server(make_starting_state(), theme="yorha")
+start_server(make_starting_state(), theme="latex")
