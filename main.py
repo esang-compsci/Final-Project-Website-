@@ -489,6 +489,29 @@ def about(state: State):
         Button("Get Started", "limb_type")
     ])
 
+add_website_css("""
+#drafter-body-- {
+    max-width: 1100px;
+    width: 90%;
+    margin: 40px auto;
+    font-size: 20px;
+    line-height: 1.8;
+}
+
+#drafter-body-- h1 {
+    font-size: 42px;
+}
+
+#drafter-body-- h2 {
+    font-size: 32px;
+}
+
+#drafter-body-- button {
+    font-size: 20px;
+    padding: 12px 24px;
+    margin: 8px;
+}
+""")
 
 # Start the website with its initial state and prosthetic catalog.
 start_server(make_starting_state(), theme="latex")
