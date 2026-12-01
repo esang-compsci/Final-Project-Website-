@@ -278,38 +278,64 @@ def save_limb_type(state: State, selected_limb_type: str):
 
 @route
 def preferences(state: State):
-    """Display questions about activities, activity level, and desired features."""
+    # Display the questions where users enter their prosthetic preferences.
     return Page(state, [
         Header("Your Activity Preferences"),
 
+        # Ask the user which activity they are most interested in.
         "What activity are you most interested in?",
+        LineBreak(),
         SelectBox(
             "selected_activity",
             ["Running", "Sports", "Everyday Activities"]
         ),
+        LineBreak(),
+        LineBreak(),
 
+        # Ask the user to select their activity level.
         "What is your activity level?",
+        LineBreak(),
         SelectBox(
             "selected_level",
             ["Low", "Moderate", "High"]
         ),
+        LineBreak(),
+        LineBreak(),
 
+        # Let users select the prosthetic features they want.
+        # Each checkbox is displayed on a separate line.
         "Which features are important to you? Select any that apply.",
+        LineBreak(),
+
+        # Check whether the user previously selected Lightweight.
         CheckBox("lightweight", "Lightweight" in state.desired_features),
-        "Lightweight",
+        " Lightweight",
+        LineBreak(),
 
+        # Check whether the user previously selected Stability and control.
         CheckBox("stability", "Stability and control" in state.desired_features),
-        "Stability and control",
+        " Stability and control",
+        LineBreak(),
 
+        # Check whether the user previously selected Energy return.
         CheckBox("energy_return", "Energy return" in state.desired_features),
-        "Energy return",
+        " Energy return",
+        LineBreak(),
 
+        # Check whether the user previously selected Comfort.
         CheckBox("comfort", "Comfort" in state.desired_features),
-        "Comfort",
+        " Comfort",
+        LineBreak(),
+        LineBreak(),
 
+        # Give users a space to enter any additional information.
         "Any additional information you would like to include?",
+        LineBreak(),
         TextArea("extra_notes", state.extra_notes),
+        LineBreak(),
+        LineBreak(),
 
+        # Allow users to review their answers or return to the previous page.
         Button("Review My Answers", "review"),
         Button("Back", "limb_type")
     ])
@@ -465,4 +491,4 @@ def about(state: State):
 
 
 # Start the website with its initial state and prosthetic catalog.
-start_server(make_starting_state())
+start_server(make_starting_state(), theme="yorha")
