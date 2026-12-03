@@ -8,7 +8,7 @@ set_site_information(
     description="Explore prosthetic limb options based on your activity level, interests, and desired features.",
     sources="Prosthetic product information from manufacturers including Ottobock, Össur, Fillauer, and College Park. Created with the help of Drafter documentation.",
     planning=["https://github.com/esang-compsci/Final-Project-Website-/blob/main/CS1FinalProject0_PickaProblemElenaSangemino.pdf", "https://github.com/esang-compsci/Final-Project-Website-/blob/main/CS1FinalProject1_Design.pdf"],
-    links=["https://github.com/esang-compsci/Final-Project-Website-"]
+    links=["https://github.com/esang-compsci/Final-Project-Website-", "https://drive.google.com/file/d/1K09twkULI8JkKag9yNuRYUb2NtPnlMCy/view?usp=drive_link"]
 )
 
 hide_debug_information()
